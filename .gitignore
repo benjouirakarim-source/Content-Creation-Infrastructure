@@ -1,0 +1,19 @@
+# أسرار ومفاتيح: لا تُرفع أبداً
+.env
+*.env
+*.key
+*.pem
+*token*
+secrets/
+# ملفات ثقيلة ومؤقتة
+output/
+input/
+models/
+*.mp4
+*.mov
+*.wav
+*.mp3
+*.onnx
+*.pt
+__pycache__/
+.venv/

@@ -1,0 +1,7 @@
+# التثبيت: pip install -r requirements.txt
+faster-whisper>=1.0        # تفريغ الصوت إلى نص (MIT)
+rembg[cpu]>=2.0            # إزالة الخلفية (MIT)
+Pillow>=10.0               # معالجة الصور
+moviepy>=2.0               # مونتاج برمجي (MIT)
+auto-editor>=24.0          # حذف الصمت تلقائياً (Unlicense)
+piper-tts>=1.2             # تعليق صوتي محلي (GPL-3.0)
